@@ -1,0 +1,18 @@
+# Local environments and IDE files
+.venv/
+__pycache__/
+.idea/
+.vscode/
+
+# Generated artefacts: rebuild locally instead of committing
+rag/data/
+finetune/outputs/
+finetune/reports/
+finetune/wandb/
+*.safetensors
+*.bin
+
+# Your own documents and datasets
+rag/docs/
+finetune/data/*
+!finetune/data/sample.jsonl

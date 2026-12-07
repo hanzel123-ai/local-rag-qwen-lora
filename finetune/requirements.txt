@@ -1,0 +1,12 @@
+# Install PyTorch first, using the command for your CUDA version from https://pytorch.org/get-started/locally/
+transformers
+datasets
+peft
+trl
+accelerate
+evaluate
+pandas
+sacrebleu
+rouge-score
+tensorboard
+wandb

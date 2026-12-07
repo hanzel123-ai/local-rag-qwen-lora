@@ -1,0 +1,2 @@
+{"messages":[{"role":"system","content":"你是一个有帮助的中文助手。"},{"role":"user","content":"什么是自注意力？"},{"role":"assistant","content":"自注意力是在序列内部计算相关性的机制，用于加权聚合信息。"}]}
+{"messages":[{"role":"system","content":"You are a helpful assistant."},{"role":"user","content":"Give a simple example of BFS."},{"role":"assistant","content":"Use a queue; pop-front, push neighbors; mark visited until target or empty."}]}
